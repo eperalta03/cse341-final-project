@@ -1,0 +1,5 @@
+### Get all patients
+GET http://localhost:4000/patients
+
+### Get patient by id
+GET http://localhost:4000/patients/69d85060fefc16a62212b78f
