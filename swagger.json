@@ -5,10 +5,9 @@
     "description": "Final Project",
     "version": "1.0.0"
   },
-  "host": "localhost:4000",
+  "host": "cse341-final-project-n32x.onrender.com",
   "basePath": "/",
   "schemes": [
-    "http",
     "https"
   ],
   "paths": {
