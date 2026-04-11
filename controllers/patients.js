@@ -2,6 +2,7 @@ const mongodb = require('../database/database');
 const {ObjectId} = require('mongodb');
 
 const getAllPatients = async (req, res) => {
+    //#swagger.tags=['Patients']
     try {
         const result = await mongodb
             .getDatabase()
@@ -19,6 +20,7 @@ const getAllPatients = async (req, res) => {
 };
 
 const getPatientById = async (req, res) => {
+    //#swagger.tags=['Patients']
     if(!ObjectId.isValid(req.params.id)){
         res.status(400).json('Must be a valid patient id to find a patient')
     }
@@ -43,6 +45,7 @@ const getPatientById = async (req, res) => {
 };
 
 const createPatient = async (req, res) => {
+    //#swagger.tags=['Patients']
     try {
         const patient = {
             firstName: req.body.firstName,
@@ -72,6 +75,7 @@ const createPatient = async (req, res) => {
 };
 
 const updatePatient = async (req, res) => {
+    //#swagger.tags=['Patients']
     if(!ObjectId.isValid(req.params.id)){
         return res.status(400).json('Must be a valid id patient to update a patient')
     }
@@ -107,6 +111,7 @@ const updatePatient = async (req, res) => {
 };
 
 const deletePatient = async (req, res) => {
+    //#swagger.tags=['Patients']
     if(!ObjectId.isValid(req.params.id)){
         return res.status(400).json('Must use a valid id patient to delete a patient')
     }

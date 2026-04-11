@@ -2,12 +2,12 @@ const validator = require('../helpers/validate');
 
 const savePatient = (req, res, next) => {
     const validationRule = {
-        firstName: 'require|string',
-        lastName: 'require|string',
-        age: 'require|numeric',
-        weight: 'require|numeric',
-        condition: 'require|string',
-        assignedDoctor: 'require|string'
+        firstName: 'required|string',
+        lastName: 'required|string',
+        age: 'required|numeric',
+        weight: 'required|numeric',
+        condition: 'required|string',
+        assignedDoctor: 'required|string'
     };
     validator(req.body, validationRule, {}, (err, status) => {
         if(!status){

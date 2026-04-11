@@ -2,6 +2,7 @@ const mongodb = require('../database/database');
 const {ObjectId} = require('mongodb');
 
 const getAllArtworks = async (req, res) => {
+    //#swagger.tags=['Artworks']
     try{
         const result = await mongodb
             .getDatabase()
@@ -19,6 +20,7 @@ const getAllArtworks = async (req, res) => {
 };
 
 const getArtworkById = async (req, res) => {
+    //#swagger.tags=['Artworks']
     if(!ObjectId.isValid(req.params.id)){
         res.status(400).json('Must use a valid artwork id to find an artwork')
     };
@@ -43,6 +45,7 @@ const getArtworkById = async (req, res) => {
 };
 
 const insetNewArtwork = async (req, res) => {
+    //#swagger.tags=['Artworks']
     try {
         const artwork = {
             title: req.body.title,
@@ -71,6 +74,7 @@ const insetNewArtwork = async (req, res) => {
 };
 
 const updateArtwork = async (req, res) => {
+    //#swagger.tags=['Artworks']
     if(!ObjectId.isValid(req.params.id)){
         res.status(400).json('Must use a valid artwork id to update one')
     };
@@ -105,6 +109,7 @@ const updateArtwork = async (req, res) => {
 };
 
 const deleteArtwork = async (req, res) => {
+    //#swagger.tags=['Artworks']
     if(!ObjectId.isValid(req.params.id)) {
         res.status(400).json('Must use a valid artwork id to delete an artwork')
     };
