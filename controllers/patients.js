@@ -96,7 +96,7 @@ const updatePatient = async (req, res) => {
             .replaceOne({_id: patientId}, patient);
 
         if (result.modifiedCount > 0) {
-            res.status(200).json('Patientt updated succesfully')
+            res.status(200).json('Patient updated succesfully')
         } else {
             res.status(500).json('Some error occurred while updating the patient.')
         }

@@ -3,3 +3,34 @@ GET http://localhost:4000/patients
 
 ### Get patient by id
 GET http://localhost:4000/patients/69d85060fefc16a62212b78f
+
+### Post a new patient
+POST http://localhost:4000/patients HTTP/1.1
+content-type: application/json
+
+{
+  "firstName": "Maria",
+  "lastName": "Lopez",
+  "age": 54,
+  "weight": 70.3,
+  "height": 1.68,
+  "condition": "Asthma",
+  "assignedDoctor": "Dr. Torres"
+}
+
+### Update a patient
+PUT http://localhost:4000/patients/69d85060fefc16a62212b78f HTTP/1.1
+content-type: application/json
+
+{
+  "firstName": "Carlos",
+  "lastName": "Ramirez",
+  "age": 40,
+  "weight": 78.5,
+  "height": 1.72,
+  "condition": "Hepatitits",
+  "assignedDoctor": "Dr. Lopez"
+}
+
+### Delete a patient 
+DELETE http://localhost:4000/patients/69d991e65e564b7901f39bfb

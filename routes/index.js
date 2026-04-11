@@ -6,4 +6,6 @@ router.get('/', (req, res) => {
 
 router.use('/patients', require('./patients'));
 
+router.use('/artworks', require('./artworks'));
+
 module.exports = router;
