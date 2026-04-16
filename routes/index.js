@@ -11,4 +11,8 @@ router.use('/patients', require('./patients'));
 
 router.use('/artworks', require('./artworks'));
 
+router.use('/3d-printings', require('./3d-printings'));
+
+router.use('/movies', require('./movies'));
+
 module.exports = router;
